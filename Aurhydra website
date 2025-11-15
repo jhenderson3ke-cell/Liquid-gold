@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurhydra - Gold-Backed Water for a Sustainable Future</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root { --primary-blue: #007BFF; --gold: #FFD700; --water-blue: #00BFFF; }
+        body { font-family: 'Arial', sans-serif; background: linear-gradient(to bottom, #e0f7fa, #ffffff); }
+        .hero { background: linear-gradient(rgba(0,123,255,0.8), rgba(0,191,255,0.8)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100"><path fill="%23007BFF" d="M0 0Q250 100 500 0T1000 0V100H0z"/></svg>'); color: white; padding: 100px 0; text-align: center; }
+        .gold-accent { color: var(--gold); font-weight: bold; }
+        .dashboard { background: #f8f9fa; padding: 50px 0; }
+        .card { border: 1px solid var(--gold); box-shadow: 0 4px 8px rgba(255,215,0,0.2); }
+        .timeline-table { font-size: 0.9em; }
+        footer { background: var(--primary-blue); color: white; padding: 20px 0; text-align: center; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Aurhydra <span class="gold-accent">AURH</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tech">Tech</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#roadmap">Roadmap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dashboard">Dashboard</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 class="display-4">Aurhydra: Revolutionizing Water Purification with Gold-Backed Crypto</h1>
+            <p class="lead">Tokenize impact. Stake for clean water. Backed by gold for stability and innovation.</p>
+            <a href="#dashboard" class="btn btn-warning btn-lg gold-accent">View Real-Time Data</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Our Mission</h2>
+            <p class="text-center">Aurhydra (AURH) is a utility token driving decentralized funding for water purification in underserved U.S. communities like Flint, MI. By staking or donating AURH, users earn "Water Credits" while funding modular filters to purify 500M gallons annually by 2030. 80% of treasury goes to projects; 20% to R&D. Inspired by water crises, we're blending blockchain with real-world impact.</p>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5>Flint Focus</h5>
+                            <p>Starting with Flint River reserves, addressing legacy lead and sediments.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5>Expansion</h5>
+                            <p>Scaling to Jackson, MS; Newark, NJ; and beyond within 5 years.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5>Impact Goal</h5>
+                            <p>100,000 residents served, with transparent blockchain tracking.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Section -->
+    <section id="tech" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Gold-Powered Technology</h2>
+            <p class="text-center">Gold isn't just backing our token—it's the core of our purification tech. Au nanoparticles (Au NPs) enhance filters for 99% pollutant removal, while gold reserves ensure financial stability.</p>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Implementation via Gold Tech</h5>
+                    <ul>
+                        <li>Gold NPs in RO/UV filters destroy organics like pesticides via photothermal conversion.</li>
+                        <li>Gold-carbon composites adsorb heavy metals in Flint sediments.</li>
+                        <li>Real-time gold sensors for IoT-blockchain monitoring.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>Maintaining Structure</h5>
+                    <ul>
+                        <li>30-50% AURH backed by recycled gold for volatility hedge.</li>
+                        <li>Stakers earn yields tied to gold appreciation.</li>
+                        <li>Ethical sourcing aligns with eco-goals, attracting green investors.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-center mt-4">Total startup: $12M, with 20% efficiency gains from gold tech.</p>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">5-Year Roadmap</h2>
+            <table class="table table-striped timeline-table">
+                <thead class="table-dark">
+                    <tr><th>Phase</th><th>Timeline</th><th>Key Activities (incl. Gold)</th><th>Deliverables</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Year 1: Foundation</td><td>Q1 2026 – Q4 2026</td><td>Launch gold-backed DAO; Au NP prototypes; Flint assessment.</td><td>Gold treasury live; $4M allocated.</td></tr>
+                    <tr><td>Year 2: Flint Pilot</td><td>Q1 2027 – Q4 2027</td><td>Deploy gold-enhanced filters; community training.</td><td>120M gallons purified; <5 ppb lead.</td></tr>
+                    <tr><td>Year 3: Jackson Expansion</td><td>Q1 2028 – Q4 2028</td><td>Optimize Au NPs; scale backing to 40%.</td><td>180M gallons; $8M treasury.</td></tr>
+                    <tr><td>Year 4: Newark & Optimization</td><td>Q1 2029 – Q4 2029</td><td>AI-NP tweaks; exchange listings.</td><td>250M gallons; 25% cost savings.</td></tr>
+                    <tr><td>Year 5: National Scale</td><td>Q1 2030 – Q4 2030</td><td>Add sites; DAO handover; perpetual fund.</td><td>500M gallons/year; self-sustaining.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard">
+        <div class="container">
+            <h2 class="text-center mb-4">Real-Time Dashboard</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-header bg-warning text-dark"><h5>Gold Spot Price (USD/oz)</h5></div>
+                        <div class="card-body">
+                            <h3 id="gold-price">$4,095.19</h3> <!-- Fallback from Nov 15, 2025 data -->
+                            <p id="gold-updated">Last updated: Loading...</p>
+                            <small>Backing AURH stability</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-header bg-primary text-white"><h5>AURH Token Price</h5></div>
+                        <div class="card-body">
+                            <h3 id="aurh-price">$0.42</h3> <!-- Mock; tie to gold in real impl -->
+                            <p id="aurh-change" class="text-success">+2.1% (24h)</p>
+                            <small>Simulated based on gold trends</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-header bg-success text-white"><h5>Flint Water Status</h5></div>
+                        <div class="card-body">
+                            <h5>Compliant</h5>
+                            <p>Lead: 3-10 ppb (90th percentile, Sep 2025 report) [[2]](grok://citation?card_id=d9d584&card_type=citation_card&type=render_inline_citation&citation_id=2)</p>
+                            <small>Below EPA 15 ppb; ongoing monitoring</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center mt-3">Water-themed crypto trends: Tokens like WATER down 3.8% today [[7]](grok://citation?card_id=acefc1&card_type=citation_card&type=render_inline_citation&citation_id=7). AURH aims for stability via gold.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Aurhydra DAO. Empowering clean water through crypto. <a href="#" class="text-warning">Join the DAO</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Real-time Gold Price Fetch
+        async function fetchGoldPrice() {
+            try {
+                const response = await fetch('https://api.metals.live/v1/spot/gold');
+                const data = await response.json();
+                const price = data.price;
+                document.getElementById('gold-price').textContent = `$${price.toFixed(2)}`;
+                document.getElementById('gold-updated').textContent = `Last updated: ${new Date().toLocaleTimeString()}`;
+            } catch (error) {
+                console.log('Fallback to static: $4,095.19 (Nov 15, 2025)');
+            }
+        }
+        fetchGoldPrice();
+        setInterval(fetchGoldPrice, 60000); // Update every minute
+
+        // Mock AURH Price (Simulate trend based on gold; replace with real API)
+        let aurhBase = 0.42;
+        function updateAurhPrice() {
+            const change = (Math.random() - 0.5) * 0.05; // Random ±2.5%
+            aurhBase += change;
+            document.getElementById('aurh-price').textContent = `$${aurhBase.toFixed(2)}`;
+            const sign = change >= 0 ? '+' : '';
+            document.getElementById('aurh-change').textContent = `${sign}${ (change * 100).toFixed(1) }% (24h)`;
+            document.getElementById('aurh-change').className = change >= 0 ? 'text-success' : 'text-danger';
+        }
+        updateAurhPrice();
+        setInterval(updateAurhPrice, 30000); // Update every 30s for demo
+
+        // Smooth scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
